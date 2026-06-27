@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>My Jobs</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+
+<nav>
+
+<h2>CareerConnect</h2>
+
+<ul>
+
+<li><a href="/recruiter-dashboard">Dashboard</a></li>
+
+<li><a href="/post-job">Post Job</a></li>
+
+<li><a href="/my-jobs">My Jobs</a></li>
+
+<li><a href="/logout">Logout</a></li>
+
+</ul>
+
+</nav>
+
+
+<div class="jobs-page">
+
+<h1>My Posted Jobs</h1>
+
+
+{% for job in jobs %}
+
+<div class="card">
+
+<h3>{{job[1]}}</h3>
+
+<p>Company: {{job[2]}}</p>
+
+<p>Location: {{job[3]}}</p>
+
+<p>Salary: {{job[4]}}</p>
+
+<p>{{job[5]}}</p>
+
+
+<a href="/edit-job/{{job[0]}}">
+<button>Edit</button>
+</a>
+
+
+<a href="/delete-job/{{job[0]}}">
+<button>Delete</button>
+</a>
+
+<a href="/applicants/{{job[0]}}">
+<button>View Applicants</button>
+</a>
+</div>
+
+{% endfor %}
+
+
+</div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs - CareerConnect</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav>
+    <h2>CareerConnect</h2>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/jobs">Jobs</a></li>
+        <li><a href="/login">Login</a></li>
+        <li><a href="/register">Register</a></li>
+    </ul>
+</nav>
+
+<section class="jobs-page">
+
+    <h1>Available Jobs</h1>
+
+    {% for job in jobs %}
+
+    <div class="card">
+
+        <h3>{{ job[1] }}</h3>
+
+        <p><strong>Company:</strong> {{ job[2] }}</p>
+
+        <p><strong>Location:</strong> {{ job[3] }}</p>
+
+        <p><strong>Salary:</strong> {{ job[4] }}</p>
+
+        <p>{{ job[5] }}</p>
+
+        <a href="/apply/{{ job[0] }}">
+            <button>Apply Now</button>
+        </a>
+
+        <a href="/edit-job/{{ job[0] }}">
+            <button class="edit-btn">Edit</button>
+        </a>
+        <a href="/delete-job/{{ job[0] }}">
+            <button class="delete-btn">Delete</button>
+        </a>
+
+    </div>
+
+    {% endfor %}
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav>
+    <h2>CareerConnect</h2>
+
+    <ul>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/jobs">Jobs</a></li>
+        <li><a href="/my-applications">My application</a></li>
+        <li><a href="/logout">Logout</a></li>
+    </ul>
+</nav>
+
+<div class="dashboard">
+
+    <h1>Welcome Candidate 👋</h1>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <h2>Available Jobs</h2>
+            <p>150</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>Applied Jobs</h2>
+            <p>0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>Saved Jobs</h2>
+            <p>0</p>
+        </div>
+
+    </div>
+
+    <li><a href="/logout">Logout</a></li>
+    
+    <a href="/post-job">
+        <button>Post a Job</button>
+    </a>
+</div>
+
+</body>
+</html>

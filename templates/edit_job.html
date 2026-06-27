@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Job</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="login-container">
+
+<h2>Edit Job</h2>
+
+<form action="/edit-job/{{ job[0] }}" method="POST">
+
+    <input type="text" name="job_title" value="{{ job[1] }}" required>
+
+    <input type="text" name="company_name" value="{{ job[2] }}" required>
+
+    <input type="text" name="location" value="{{ job[3] }}" required>
+
+    <input type="text" name="salary" value="{{ job[4] }}" required>
+
+    <textarea name="description" rows="5">{{ job[5] }}</textarea>
+
+    <button type="submit">Update Job</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

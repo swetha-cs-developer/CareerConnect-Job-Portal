@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Applications</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav>
+
+<h2>CareerConnect</h2>
+
+<ul>
+
+<li><a href="/dashboard">Dashboard</a></li>
+
+<li><a href="/jobs">Jobs</a></li>
+
+<li><a href="/my-applications">My Applications</a></li>
+
+</ul>
+
+</nav>
+
+<div class="jobs-page">
+
+<h1>My Applications</h1>
+
+{% for app in applications %}
+
+<div class="card">
+
+<h3>{{ app[1] }}</h3>
+
+<p>{{ app[2] }}</p>
+
+<p>{{ app[3] }}</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+</html>

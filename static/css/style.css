@@ -1,0 +1,242 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+nav{
+    background:#0d6efd;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li{
+    margin-left: 25px;
+}
+
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    flex:1;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    margin:20px 0;
+}
+
+.hero input{
+    width:300px;
+    padding:10px;
+}
+
+.hero button{
+    padding:10px 20px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.jobs{
+    width:80%;
+    margin:auto;
+}
+
+.jobs h2{
+    margin-bottom:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:8px;
+}
+
+.card button{
+    margin-top:15px;
+    padding:10px 20px;
+    background:#198754;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+.login-container{
+    width:400px;
+    margin:80px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+.login-container h2{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.login-container input{
+    width:100%;
+    padding:12px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.login-container button{
+    width:100%;
+    padding:12px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.login-container button:hover{
+    background:#0b5ed7;
+}
+
+.login-container p{
+    text-align:center;
+    margin-top:20px;
+}
+.jobs-page{
+    width:80%;
+    margin:40px auto;
+}
+
+.jobs-page h1{
+    margin-bottom:30px;
+    text-align:center;
+}
+.dashboard{
+    width:80%;
+    margin:40px auto;
+}
+
+.dashboard h1{
+    margin-bottom:30px;
+}
+
+.dashboard-cards{
+    display:flex;
+    gap:20px;
+}
+
+.dashboard-card{
+    flex:1;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.dashboard-card h2{
+    margin-bottom:15px;
+}
+
+.dashboard-card p{
+    font-size:30px;
+    font-weight:bold;
+    color:#0d6efd;
+}
+.dashboard a{
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    margin: 10px;
+}
+.dashboard button{
+    background-color: #0d6efd;
+    color: white;
+    padding:10px;
+    margin-top: 20px;
+    border: none;
+}
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    resize:none;
+}
+.delete-btn{
+    background:red;
+    color:white;
+    margin-left:10px;
+}
+.edit-btn{
+    background:orange;
+    color:white;
+    margin-left:10px;
+}
+.dashboard-container{
+    text-align:center;
+    padding:50px;
+}
+
+
+.dashboard-cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+
+.dashboard-card{
+    width:250px;
+    padding:25px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px #ccc;
+}
+
+
+.dashboard-card button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+}

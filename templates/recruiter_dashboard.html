@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Recruiter Dashboard</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>CareerConnect</h2>
+
+<ul>
+    <li><a href="/recruiter-dashboard">Dashboard</a></li>
+    <li><a href="/post-job">Post Job</a></li>
+    <li><a href="/jobs">Jobs</a></li>
+    <li><a href="/logout">Logout</a></li>
+</ul>
+
+</nav>
+
+
+<div class="dashboard-container">
+
+<h1>Welcome Recruiter 👨‍💼</h1>
+
+<p>Manage your job postings</p>
+
+
+<div class="dashboard-cards">
+
+<div class="dashboard-card">
+
+<h2>📢 Post Job</h2>
+
+<p>Create new job openings.</p>
+
+<a href="/post-job">
+<button>Post Job</button>
+</a>
+
+</div>
+
+
+<div class="dashboard-card">
+
+<h2>💼 View Jobs</h2>
+
+<p>Check available jobs.</p>
+
+<a href="/jobs">
+<button>View Jobs</button>
+</a>
+
+</div>
+
+
+
+<div class="dashboard-card">
+
+<h2>🚪 Logout</h2>
+
+<p>Exit your account.</p>
+
+<a href="/logout">
+<button>Logout</button>
+</a>
+
+</div>
+
+
+</div>
+<a href="/my-jobs">
+    <button>My Posted Jobs</button>
+</a>
+</div>
+
+</body>
+</html>
